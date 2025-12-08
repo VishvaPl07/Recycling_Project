@@ -58,6 +58,7 @@ ROMS improves accuracy, traceability, and efficiency within recycling production
 - Context API authentication state
 
 ---
+```bash
 oms-project/
 │
 ├── roms-backend/ # Django backend API
@@ -76,7 +77,7 @@ oms-project/
 ├── .gitignore # Git ignore rules
 └── README.md # Project documentation
 
-
+```
 ---
 
 ## 🔐 Roles & Permissions
