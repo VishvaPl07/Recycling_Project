@@ -105,6 +105,7 @@ Frontend Setup
 cd roms-frontend
 npm install
 npm run dev
+```
 
 🧪 API Endpoints (examples)
 Method	Endpoint	Description
@@ -112,6 +113,7 @@ POST	/api/auth/token/	Login with email & password
 GET	/api/auth/me/	Fetch logged-in user details
 GET	/api/core/materials/	List materials
 POST	/api/core/batches/	Create production batch (Admin/Manager)
+
 🚀 Future Enhancements
 
 Advanced real-time dashboards with charts
