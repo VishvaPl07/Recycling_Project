@@ -119,20 +119,20 @@ npm run dev
 
 ## 🚀 Future Enhancements
 
--Advanced real-time dashboards with charts
+- Advanced real-time dashboards with charts
 
--Multi-warehouse & multi-location inventory tracking
+- Multi-warehouse & multi-location inventory tracking
 
--Automatic material weighing with IoT integration
+- Automatic material weighing with IoT integration
 
--Billing & invoicing system
+- Billing & invoicing system
 
--Mobile app for operator workflows
+- Mobile app for operator workflows
 
 ## 👤 Author
 
-Shivkumar Patel
-Full-Stack Developer — Python | Django | React
+- Shivkumar Patel
+- Full-Stack Developer — Python | Django | React
 
 
 
