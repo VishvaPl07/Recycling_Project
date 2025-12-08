@@ -107,26 +107,29 @@ npm install
 npm run dev
 ```
 
-🧪 API Endpoints (examples)
-Method	Endpoint	Description
-POST	/api/auth/token/	Login with email & password
-GET	/api/auth/me/	Fetch logged-in user details
-GET	/api/core/materials/	List materials
-POST	/api/core/batches/	Create production batch (Admin/Manager)
+## 🧪 API Endpoints (Examples)
 
-🚀 Future Enhancements
+| Method | Endpoint | Description |
+|--------|----------|-------------|
+| **POST** | `/api/auth/token/` | Login with email & password |
+| **GET** | `/api/auth/me/` | Fetch logged-in user details |
+| **GET** | `/api/core/materials/` | List raw materials |
+| **POST** | `/api/core/batches/` | Create production batch (Admin/Manager) |
 
-Advanced real-time dashboards with charts
 
-Multi-warehouse & multi-location inventory tracking
+## 🚀 Future Enhancements
 
-Automatic material weighing with IoT integration
+-Advanced real-time dashboards with charts
 
-Billing & invoicing system
+-Multi-warehouse & multi-location inventory tracking
 
-Mobile app for operator workflows
+-Automatic material weighing with IoT integration
 
-👤 Author
+-Billing & invoicing system
+
+-Mobile app for operator workflows
+
+## 👤 Author
 
 Shivkumar Patel
 Full-Stack Developer — Python | Django | React
