@@ -1,152 +1,132 @@
-♻ Recycling Operations Management System (ROMS)
+# ♻ Recycling Operations Management System (ROMS)
 
-The Recycling Operations Management System (ROMS) is a full-stack application designed to streamline and digitalize the entire recycling workflow, from raw material intake to production and finished goods output. It enables real-time tracking, automation, operational control, and financial analysis through a unified platform.
+The **Recycling Operations Management System (ROMS)** is a full-stack application designed to streamline and digitalize the entire recycling workflow — from raw material intake to production and finished product output. It enables real-time tracking, automation, operational transparency, and financial insight through a unified platform.
 
-ROMS improves accuracy, transparency, and efficiency within recycling production environments and supports scalable business growth with analytics-driven insights.
+ROMS improves accuracy, traceability, and efficiency within recycling production environments and supports scalable business growth through analytics-driven decision-making.
 
-🚀 Key Features
-🔧 Operations & Production
+---
 
-Manage raw material intake, production batches, and output quantities
+## 🚀 Key Features
 
-Track inventory across RAW, WIP (Work-in-Progress), and FINISHED goods
+### 🔧 Operations & Production
+- Manage raw material intake, suppliers, production batches, and output quantities
+- Track inventory across **RAW**, **WIP**, and **FINISHED**
+- Real-time monitoring of production stages & workflow status
 
-Enable real-time monitoring of production stages and material flow
+### 👥 User & Workforce Management
+- Custom roles: **SUPERUSER**, **ADMIN**, **MANAGER**, **OPERATOR**
+- Superuser-managed onboarding (no public registration)
+- Role-based access control for pages & API operations
 
-👥 User & Workforce Management
+### 📊 Analytics & Reporting
+- Live operational dashboard with KPIs
+- Material, production, and usage reports
+- Financial visibility & audit trail
 
-Custom roles: SUPERUSER, ADMIN, MANAGER, OPERATOR
+### 💰 Cost & Resource Efficiency
+- Track material costs and labour usage
+- Reduce manual paperwork & calculation errors
+- Improve profitability through resource optimization
 
-Superuser-managed accounts (no public self-registration)
+---
 
-Role-based access control for pages and API operations
+## 🎯 Project Objectives
 
-📊 Analytics & Reporting
+- Centralized management of **production, labour, inventory, and financials**
+- Real-time reporting dashboards for data-driven decision making
+- Automation of manual processes to reduce errors and delays
+- Enhanced traceability with digital records and audits
+- Improved resource utilization and sustainability
+- Scalable architecture supporting future expansion
 
-Interactive dashboard for:
+---
 
-Supplier counts
+## 🧱 Technology Stack
 
-Material inventory
+### Backend
+- **Django 5**
+- **Django REST Framework**
+- **PostgreSQL**
+- **SimpleJWT** (Access & Refresh Tokens)
+- Custom User + Email authentication
+- Role-based permissions
 
-Production statistics
+### Frontend
+- **React + Vite**
+- React Router v6
+- Axios Interceptors
+- Context API authentication state
 
-Real-time operational and financial insights
-
-💰 Cost & Resource Control
-
-Track material costs and labour input
-
-Automated records and audit trail for transparency
-
-🎯 Project Objectives
-
-Centralized management of production, labour, and raw materials
-
-Real-time dashboards for operational and financial insights
-
-Automation to reduce manual errors and delays
-
-Enhanced traceability with digital records & audit logs
-
-Improved cost efficiency and resource utilization
-
-Scalable architecture supporting long-term business expansion
-
-🧱 Technology Stack
-Backend
-
-Django 5 + Django REST Framework
-
-PostgreSQL
-
-SimpleJWT for secure authentication (Access + Refresh)
-
-Custom User Model with email-based login
-
-Role-based authorization
-
-Frontend
-
-React (Vite)
-
-React Router
-
-Axios (with automatic token refresh interceptor)
-
-Auth Context API for state management
-
-📁 Project Structure
-roms-project/
+---
+oms-project/
 │
-├── roms_backend/         # Django API backend
-│   ├── accounts/         # Custom user & auth
-│   ├── core/             # ROMS domain logic & CRUD
-│   └── manage.py
+├── roms-backend/ # Django backend API
+│ ├── accounts/ # Custom user model & auth endpoints
+│ ├── core/ # ROMS domain modules (Suppliers, Batches, Materials, etc.)
+│ └── manage.py # Django entry script
 │
-├── roms-frontend/        # React frontend application
-│   ├── src/
-│   │   ├── pages/        # Dashboard, Materials, Batches, Users, etc.
-│   │   ├── context/      # Auth context
-│   │   └── api/axios.js  # Axios instance with interceptors
-│   └── package.json
+├── roms-frontend/ # React frontend
+│ ├── src/
+│ │ ├── pages/ # All UI pages (Dashboard, Materials, Batches, Users, etc.)
+│ │ ├── context/ # Auth context (JWT)
+│ │ └── api/axios.js # Axios instance with interceptors
+│ └── package.json
 │
-└── README.md
+├── venv/ # Virtual environment (ignored in Git)
+├── .gitignore # Git ignore rules
+└── README.md # Project documentation
 
-🔐 Authentication & Roles
-Role	Permissions
-SUPERUSER	Full control, create/manage users
-ADMIN	Manage production, materials, users
-MANAGER	Create/approve batches & materials
-OPERATOR	Read-only + Create raw material intake
-🖥 Screens & Modules
-Page	Features
-Login	Email + password authentication
-Dashboard	KPIs & recent activities
-Suppliers	CRUD management
-Raw Materials	CRUD + Used in production batches
-Production Batches	Track input/output, statuses
-Inventory	RAW / WIP / FINISHED
-Users & Roles	Admin page for user management
-🛠 Setup Instructions
-🔹 Backend Setup
-cd roms_backend
+
+---
+
+## 🔐 Roles & Permissions
+
+| Role | Permissions |
+|-------|------------|
+| **SUPERUSER** | Full system control, manage users, system admin |
+| **ADMIN** | Manage users, materials, batches, reporting |
+| **MANAGER** | Create & update batches, operations management |
+| **OPERATOR** | Intake entry, view-only access to other modules |
+
+---
+
+## 🛠 Setup Instructions
+
+### Backend Setup
+```bash
+cd roms-backend
 pip install -r requirements.txt
 python manage.py migrate
 python manage.py createsuperuser
 python manage.py runserver
 
-🔹 Frontend Setup
+Frontend Setup
 cd roms-frontend
 npm install
 npm run dev
 
-🧪 API Endpoints (Sample)
+🧪 API Endpoints (examples)
 Method	Endpoint	Description
-POST	/api/auth/token/	Login
-GET	/api/auth/me/	Current user info
-GET	/api/core/materials/	List raw materials
-POST	/api/core/batches/	Create production batch
+POST	/api/auth/token/	Login with email & password
+GET	/api/auth/me/	Fetch logged-in user details
+GET	/api/core/materials/	List materials
+POST	/api/core/batches/	Create production batch (Admin/Manager)
 🚀 Future Enhancements
 
-Advanced analytics dashboards with charts
+Advanced real-time dashboards with charts
 
-Invoicing & billing automation
+Multi-warehouse & multi-location inventory tracking
 
-Multi-warehouse inventory support
+Automatic material weighing with IoT integration
 
-Mobile app version for operators
+Billing & invoicing system
 
-IoT scale integration for automatic weight tracking
-
-📄 License
-
-This project is developed for educational and commercial demonstration purposes.
+Mobile app for operator workflows
 
 👤 Author
 
 Shivkumar Patel
-Full-Stack Developer | Python | Django | React
-🔗 GitHub: https://github.com/VishvaPl07
+Full-Stack Developer — Python | Django | React
 
-💼 LinkedIn (optional placeholder): https://linkedin.com/in/YOUR-PROFILE
+
+
