@@ -87,9 +87,9 @@ DATABASES = {
         'ENGINE': 'django.db.backends.postgresql',
         'NAME': 'roms_db',
         'USER': 'postgres',
-        'PASSWORD': '9876',  # CHANGE THIS
+        'PASSWORD': '1234',  # CHANGE THIS
         'HOST': '127.0.0.1',
-        'PORT': '5432',
+        'PORT': '5433',
     }
 }
 
